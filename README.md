@@ -1,4 +1,6 @@
-# Excel Sales Dashboard 2026
+# Excel Sales Dashboard 2026.
+
+![Sales Dashboard](PNG.png)
 
 An interactive Excel dashboard built to analyse sales performance using PivotTables, PivotCharts, slicers and KPI cards.
 
